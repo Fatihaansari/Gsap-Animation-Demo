@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#0f252a,#4b0057,#7c3aed);
+    color:rgb(221, 236, 238);
+    text-align:center;
+}
+
+h1{
+    margin:30px;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.box{
+    width:170px;
+    height:120px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,.4);
+    backdrop-filter:blur(8px);
+    background:rgba(255,255,255,.1);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    cursor:pointer;
+}
